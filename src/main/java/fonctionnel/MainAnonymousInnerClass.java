@@ -12,4 +12,5 @@ public class MainAnonymousInnerClass {
         final Runnable helloLambda = () -> System.out.println("Hello lambda");
         helloLambda.run();
     }
+
 }

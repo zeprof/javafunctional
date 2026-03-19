@@ -13,13 +13,13 @@ public class ClassAnonyme {
         };
         r.run();
 
-        final Runnable helloFromLambda = () -> System.out.println("Hello from lambda");
-        helloFromLambda.run();
+        Runnable helloFromLambda = () -> System.out.println("Hello from lambda");
+
 
         Supplier<String> supplier = () -> "Hello";
         System.out.println(supplier.get());
 
-        final Consumer<String> stringConsumer = s1 -> System.out.println(s1);
+        final Consumer<String> stringConsumer = (s1) -> System.out.println(s1);
         stringConsumer.accept("Loki, ECOUTE !!!!!");
 
     }
